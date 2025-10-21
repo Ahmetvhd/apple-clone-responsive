@@ -1,0 +1,694 @@
+:root{
+   --color1: rgb(53, 53, 53);
+   --color2: rgba(241,241,248,255);
+   --color3: rgba(0,123,254,255);
+   --color4:  #696969;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 10px;
+    overflow-x: hidden;
+    font-weight: inherit;
+    font-family: 'Titillium', sans-serif;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: var(--color3);
+}
+img{
+   width: 100%;
+}
+h1{
+    margin-top: 7rem;
+    font-size: 5.5rem;
+}
+h3{
+    font-size: 2.5rem;
+    font-weight: inherit;
+}
+.bebas{
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.navbar{
+    background-color:rgba(255, 255, 255, 0.803);
+    width: 100%;
+    position: fixed;
+    z-index: 3;
+}
+.nav{
+    top: 0;     
+    width: 100%;
+    max-width: 65%;
+    margin: auto;
+    height: 44px;
+    display: flex;
+    gap: 3%;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav a{
+    font-size: 1.3rem;
+    color: rgb(53, 53, 53);
+    font-family: 'Titillium', sans-serif;
+    font-weight: inherit;
+}
+.nav a i{
+    font-size: 1.7rem;
+    margin-left: 15px;
+}
+.apple{
+    margin-right: 40px;
+}
+.menu{
+
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+.icon-group{
+    display: flex;
+}
+.icon-group span {
+    display: none;
+}
+#img1{
+    background-image: url(image/ilkgörsel.png);
+    width: 100%;
+    height: 664px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+
+#img2{
+    background-image: url(image/macbook.png);
+    width: 100%;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 12px;
+    cursor: pointer;
+}
+#img3{
+    background-image: url(image/telefonlar.png);
+    width: 100%;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 12px;
+    cursor: pointer;
+}
+#img4{
+    background-image: url(image/ipadpro.png);
+    max-width: 720px;;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: white;
+    cursor: pointer;
+}
+#img5{
+    background-image: url(image/ipadair.png);
+    max-width: 720px;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+}
+#img6{
+    background-image: url(image/watch.png);
+    max-width: 720px;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+}
+#img7{
+    background-image: url(image/airpodsdede.jpg);
+    max-width: 720px;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+#img8{
+    background-image: url(image/macbookpro.png);
+    max-width: 720px;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+}
+#img9{
+    background-image: url(image/airpodsmax.png);
+    max-width: 720px;
+    height: 577px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+}
+article h2 {
+    font-size: 3rem;
+    font-family: 'Titillium', sans-serif;
+    color: white;
+}
+article p {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: 'Titillium', sans-serif;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+.flex-box{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+} 
+.top-90{
+    margin-top: 90px;
+}
+.relative{
+    position: relative;
+}
+.absolute{
+    width: 60px;
+    position: absolute;
+    left: -20px;
+    top: -20px;
+}
+.bubble{
+    background-color:var(--color3);
+    width: 250px;
+    height: 180px;
+    border-radius: 40px;
+    padding-left: 30px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.bubble-p{
+    background-color:var(--color3) ;
+    width: 260px;
+    height: 40px;
+    border-radius: 40px;
+    line-height: 40px;
+    text-align: center;
+    padding-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.laptop{
+    position: absolute;
+    left: 55%;
+    top: 8%;
+    z-index: 2;
+    transform: rotate(10deg);
+    max-width: 13rem;
+}
+.tablet{
+    position: absolute;
+    left: 55%;
+    top: 24%;
+    z-index: 1;
+    transform: rotate(350deg);
+    max-width: 13rem;
+    max-height: 9rem;
+}
+.btnw{
+    background-color: var(--color3);
+    border: 1px solid var(--color3);
+    color:white;
+    font-size: 1.8rem;
+    cursor: pointer;
+    border-radius: 1000px;
+    padding: 1rem 1.5rem;
+    margin-top: 15px;
+ 
+}
+.btnw:hover{
+    text-shadow:0 0 50px white;
+}
+.btn{
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid var(--color3);
+    color: var(--color3);
+    font-size: 1.8rem;
+    cursor: pointer;
+    border-radius: 1000px;
+    padding: 1rem 1.5rem;
+    margin-top: 15px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+.btn::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 1000px;
+    background-color: var(--color3);
+    z-index: -1;
+}
+.btn:hover{
+    z-index: 0;
+    color: white;
+}
+.buttons{
+    display: flex;
+    column-gap: 1.5rem;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows: repeat(3,1fr);
+    row-gap: 12px;
+    justify-content: center;
+    margin-top: 12px;
+    margin-left: 12px;
+}
+section h2{
+    font-size: 3.7rem;
+    margin-top: 55px;
+}
+section h4 {
+    font-size: 2rem;
+    font-weight: inherit;
+}
+section .btn {
+    font-size: 1.3rem;
+    height: 1.5rem;
+}
+section .btnw{
+    font-size: 1.3rem;
+    height: 1.5rem;
+    font-weight: 500;
+}
+.air{
+    display: flex;
+    align-items: center;
+    margin-top: -20px;
+    margin-bottom: -20px;
+}
+.air span {
+    font-weight: 500;
+    font-size: 5rem;
+    font-family: 'Attacks', sans-serif;
+    color: var(--color3);
+}
+section i {
+    margin-right: 5px;
+}
+section a{
+    font-size: 3.5rem;
+    color: black;
+    font-family: 'Lemon/Milk', sans-serif;
+    margin-top: 55px;
+}
+#series{
+    font-weight: inherit;
+    font-size: 1.5rem;
+    margin-top: -15px;
+    margin-left: 20px;
+}
+.airpods{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-left: -150px;
+}
+.airpods .btn {
+    border-color: white;
+    color: white;
+}
+.airpods .btn:hover{
+    border-color: var(--color3);
+}
+#img8{
+    color: white;
+}
+#img9 h2{
+    margin-top:400px;
+}
+footer{
+    background-color: #f5f4f6;
+    margin-top: 12px;
+}
+footer p {
+    font-size: 1.3rem;
+    color: var(--color4);
+    margin-top: 15px;
+}
+.container-header a {
+    border-bottom: 1px solid black;
+}
+.container-header{
+    text-align: start;
+    width:70%;
+    display: flex;
+    row-gap: 7px;
+    flex-direction: column;
+    align-items: start;
+    justify-self: center;
+}
+.hr{
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+
+}
+.container-article{
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    justify-self: center;
+}
+.container-article a {
+    color: var(--color4);
+    font-size: 1.3rem;
+    line-height: 2.5rem;
+}
+.container-article h5{
+    font-size: 1.3rem;
+    margin:10px 0 10px;
+    font-weight: 100;
+}
+.container-article a:hover{
+    text-decoration: underline;
+}
+.footer-p{
+    width: 70%;
+    margin-left: 15%;
+    margin-top: 30px;
+}
+.footer-p a{
+    color: var(--color3);
+}
+.footer-aside{
+    width: 70%;
+    margin-left: 15%;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-aside a{
+    color: var(--color4);
+    font-size: 1.3rem;
+}
+.footer-aside a:hover{
+    text-decoration: underline;
+}
+.container-footer{
+    width: 70%;
+    margin-left: 15%;
+    padding-bottom: 15px;
+}
+.container-footer a {
+    color: var(--color4);
+    font-size: 1.2rem;
+}
+.container-footer a:hover{
+    text-decoration: underline;
+}
+.line{
+    border-left: 1px solid var(--color4);
+    margin-left: 5px;
+    margin-right: 7px;
+}
+@media (max-width:1025px){
+    #img1{
+        margin: auto;
+        width: 98%;
+        max-width: 1024px;
+
+    }
+    #img2{
+        margin: auto;
+        width: 98%;
+        max-width: 1024px;
+        background-position: center;
+    }
+    #img3{
+        margin: auto;
+        width: 98%;
+        max-width: 1024px;
+        background-position: center;
+    }
+    #img4{
+        background-image: url(image/macbookpro768px.png);
+        background-position: center;
+        max-width: 500px;
+        background-size: cover;
+    }
+   #img5{
+    background-image: url(image/ipadair768px.png);
+    background-position: left;
+    max-width:500px; 
+    background-size:cover;
+   }
+   #img6{
+    background-image: url(image/watch768px-Photoroom.png);
+    background-position: left;
+    max-width:500px; 
+    background-size: cover;
+   }
+   #img7{
+    background-image: url(image/airpodsdede768.jpeg);
+    background-position: left;
+    max-width:500px; 
+    object-fit: cover;
+    background-size: cover;
+    justify-content: center;
+   }
+   #img8{
+    background-image: url(image/macbookpro768px.png);
+    background-position: left;
+    max-width:500px; 
+    background-size: cover;
+   }
+   #img9{
+    background-image: url(image/airpodsmax768.png);
+    background-position: left;
+
+    max-width:500px; 
+    justify-content: end;
+    background-size: cover;
+   }
+    #img7 h2{
+    margin-top: 350px;
+   }
+   .airpods{
+    margin-left: -50px;
+    text-align: start;
+   }
+   .airpods h2 {
+    margin-left: -100px;
+   }
+   .airpods .buttons {
+    margin-left: -50px;
+   }
+   .bottom{
+    margin-bottom: 50px;
+   }
+   .container-article{
+    grid-template-columns: 1fr;
+   }
+   .footer-aside {
+    flex-direction: column-reverse;
+   }
+}
+@media (max-width:768px){
+
+    .nav{
+        max-width: 100%;
+    }
+    .icon-group{
+        display: flex;
+        gap: 15px;
+    }
+    .icon-group span{
+        display: block;
+    }
+    .menu{
+        display: none   ;
+    }
+    .laptop{
+        left: 60%;
+    }
+    .tablet{
+        left: 60%;
+    }
+    #img1{
+        margin: auto;
+        width: 98%;
+        max-width: 768px;
+
+    }
+    #img2{
+        margin: auto;
+        width: 98%;
+        max-width: 768px;
+        background-position: center;
+    }
+    #img3{
+        margin: auto;
+        width: 98%;
+        max-width: 768px;
+        background-position: center;
+    }
+    #img4{
+        background-image: url(image/macbookpro768px.png);
+        background-position: center;
+        max-width: 366px;
+        background-size: cover;
+    }
+   #img5{
+    background-image: url(image/ipadair768px.png);
+    background-position: left;
+    max-width:366px; 
+    background-size:cover;
+   }
+   #img6{
+    background-image: url(image/watch768px-Photoroom.png);
+    background-position: left;
+    max-width:366px; 
+    background-size: cover;
+   }
+   #img7{
+    background-image: url(image/airpodsdede768.jpeg);
+    background-position: left;
+    max-width:366px; 
+    object-fit: cover;
+    background-size: cover;
+    justify-content: center;
+   }
+   #img8{
+    background-image: url(image/macbookpro768px.png);
+    background-position: left;
+    max-width:366px; 
+    background-size: cover;
+   }
+   #img9{
+    background-image: url(image/airpodsmax768.png);
+    background-position: left;
+    max-width:366px; 
+    justify-content: end;
+    background-size: cover;
+   }
+   #img7 h2{
+    margin-top: 350px;
+   }
+   html{
+    font-size: 9px;
+   }
+   .airpods{
+    margin-left: -50px;
+    text-align: start;
+   }
+   .airpods h2 {
+    margin-left: -100px;
+   }
+   .airpods .buttons {
+    margin-left: -50px;
+   }
+   .bottom{
+    margin-bottom: 50px;
+   }
+   .container-article{
+    grid-template-columns: 1fr;
+   }
+   .footer-aside {
+    flex-direction: column-reverse;
+   }
+}
+@media (max-width:426px){
+    html{
+        font-size: 8px;
+    }
+    .grid-container{
+        grid-template-columns: 1fr;
+    }
+    .laptop{
+        left: 65%;
+    }
+    .tablet{
+        left: 65%;
+    }
+    #img1{
+        margin: auto;
+        width: 97%;
+        max-width: 425px;
+    }
+    #img2{
+        margin: auto;
+        width: 97%;
+        max-width: 425px;
+    }
+    #img3{
+        background-image: url(image/iphone425.png);
+        max-width: 425px;
+        width: 97%;
+        background-size: cover;
+    }
+    #img4{
+        background-image: url(image/ipadpro425.png);
+        max-width: 425px;
+        width: 97%;
+        background-position: center;
+        background-size: cover;
+    }
+    #img5{
+        background-image: url(image/ipadair425.png);
+        max-width: 425px;
+        width: 97%;
+        background-position: center;
+        background-size: cover;
+    }
+    #img6{
+        background-image: url(image/watch425.png);
+        max-width: 425px;
+        width: 97%;
+        background-position: center;
+        background-size: cover;
+    }
+    #img7{
+        background-image: url(image/airpodsdede768.jpeg);
+        max-width: 425px;
+        width: 97%;
+        background-position: center;
+        background-size: cover;
+    }
+    #img8{
+        background-image: url(image/macbookpro425.png);
+        max-width: 425px;
+        width: 97%;
+        background-position: center;
+        background-size: cover;
+    }
+    #img9{
+        background-image: url(image/airpodsmax768.png);
+        max-width: 425px;
+        width: 97%;
+        background-position: center;
+        background-size: cover;
+    }
+    .airpods {
+        margin-bottom: 50px;
+    }
+}
